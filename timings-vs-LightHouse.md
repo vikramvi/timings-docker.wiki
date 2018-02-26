@@ -1,17 +1,17 @@
 1. Install Lighthouse
-- npm install -g lighthouse
+    - npm install -g lighthouse
 
 2. How to run
-- lighthouse https://www.smava.de --view  ( default throttling is enabled )
-- lighthouse https://www.smava.de --view --disable-device-emulation --disable-network-throttling  --disable-cpu-throttling  ( disable all the throttling )
+    - lighthouse https://www.smava.de --view  ( default throttling is enabled )
+    - lighthouse https://www.smava.de --view --disable-device-emulation --disable-network-throttling  --disable-cpu-throttling  ( disable all the throttling )
 
 
 3. Help 
-- lighthouse --help
+    - lighthouse --help
 
 4. Limitation compared to timings
-- data is not getting saved
-- can't view historical data
-- pattern can't be found as historical data is absent
+    - data is not getting saved
+    - can't view historical data
+    - pattern can't be found as historical data is absent
 
 
