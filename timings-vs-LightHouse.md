@@ -20,3 +20,4 @@
     - https://github.com/GoogleChrome/lighthouse/issues/4606
     - https://github.com/GoogleChrome/lighthouse/issues/4403
     - https://www.youtube.com/watch?v=XEw_n_wsk1o
+    - https://www.youtube.com/watch?v=d98CAgQNeaM + https://github.com/ebidel/lighthouse-ci
