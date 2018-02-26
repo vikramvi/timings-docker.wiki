@@ -8,6 +8,7 @@
 
 3. Help 
     - lighthouse --help
+    - Custom Configuration ( https://github.com/GoogleChrome/lighthouse/blob/master/docs/configuration.md )
 
 4. Limitation compared to timings
     - data is not getting saved
