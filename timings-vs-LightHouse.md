@@ -18,3 +18,4 @@
 5. Setup similar to timings is possible ?
     - https://github.com/GoogleChrome/lighthouse/issues/1833 ( ? )
     - https://github.com/GoogleChrome/lighthouse/issues/4606
+    - https://github.com/GoogleChrome/lighthouse/issues/4403
