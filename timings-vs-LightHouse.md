@@ -15,4 +15,4 @@
     - can't view historical data
     - pattern can't be found as historical data is absent
 
-
+5. Setup similar to timings is possible ?
