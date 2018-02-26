@@ -19,3 +19,4 @@
     - https://github.com/GoogleChrome/lighthouse/issues/1833 ( ? )
     - https://github.com/GoogleChrome/lighthouse/issues/4606
     - https://github.com/GoogleChrome/lighthouse/issues/4403
+    - https://www.youtube.com/watch?v=XEw_n_wsk1o
