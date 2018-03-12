@@ -22,3 +22,4 @@
     - https://www.youtube.com/watch?v=XEw_n_wsk1o
     - https://www.youtube.com/watch?v=d98CAgQNeaM + https://github.com/ebidel/lighthouse-ci
     - https://michaljanaszek.com/blog/test-website-performance-with-puppeteer ( https://github.com/Everettss/test-website-performance-with-puppeteer ) 
+    - https://github.com/Everettss/test-website-performance-with-puppeteer/issues/1 ( Query: Does this make use of "lighthouse" library )
