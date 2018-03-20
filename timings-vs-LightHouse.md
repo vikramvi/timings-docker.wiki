@@ -27,4 +27,7 @@
 6. To Read / Review
     - https://kitconcept.com/blog/continuous-performance-analysis-with-lighthouse-and-jenkins/
     - https://www.google.de/search?dcr=1&q=lighthouse+testing+framework&sa=X&ved=0ahUKEwiigPrP19_ZAhUS_qQKHS4VA-Q4ChDVAghrKAU&biw=1859&bih=965
+
+    - https://github.com/paulirish/pwmetrics/issues/160#issuecomment-373950287
+    - https://github.com/GoogleChrome/lighthouse/issues/4715
    
