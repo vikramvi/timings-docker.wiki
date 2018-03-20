@@ -14,6 +14,8 @@
     - data is not getting saved
     - can't view historical data
     - pattern can't be found as historical data is absent
+    - need to write program to parse output data for assertion
+    - mainly used as CLI tool during development
 
 5. Setup similar to timings is possible ?
     - https://github.com/GoogleChrome/lighthouse/issues/1833 ( ? )
